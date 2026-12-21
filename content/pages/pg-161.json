@@ -1,0 +1,166 @@
+{
+  "blocks": [
+    {
+      "id": "b-1",
+      "type": "section",
+      "props": {
+        "label": "Section 1",
+        "role": "section",
+        "html": "<main>\n<style>\n.crumb{{display:flex;flex-wrap:wrap;gap:8px;font-size:13.5px;margin-bottom:18px}}.crumb a{{text-decoration:none;opacity:.8}}.crumb a:hover{{opacity:1;text-decoration:underline}}.crumb span{{opacity:.45}}.crumb b{{font-weight:600}}\n.sec{{padding:90px 0}}.sec h2{{margin:10px 0 14px}}.cream{{background:var(--cream)}}.foamb{{background:var(--foam)}}\n.cta-band{{background:linear-gradient(135deg,var(--navy),var(--deep));color:#fff;border-radius:28px;padding:44px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;position:relative;overflow:hidden}}\n.cta-band h2{{color:#fff;font-size:clamp(28px,3.6vw,44px);margin:0;overflow-wrap:anywhere}}.cta-band>div{{min-width:0}}.cta-band p{{color:#c9d5e6;margin:8px 0 0}}.cta-band .acts{{display:flex;gap:12px;flex-wrap:wrap}}\n.cta-band:after{{content:\"\";position:absolute;right:-60px;bottom:-90px;width:260px;height:260px;border-radius:50%;border:2px solid rgba(95,179,224,.35);box-shadow:0 0 0 30px rgba(95,179,224,.08)}}\n.faqx details{{background:#fff;border-radius:16px;margin-bottom:12px;box-shadow:0 10px 24px -22px rgba(13,42,82,.6);border:1px solid var(--line)}}\n.faqx summary{{padding:18px 54px 18px 20px;font-weight:700;cursor:pointer;list-style:none;position:relative}}.faqx summary::-webkit-details-marker{{display:none}}\n.faqx summary:after{{content:\"+\";position:absolute;right:18px;top:50%;transform:translateY(-50%);width:26px;height:26px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;transition:.3s}}\n.faqx details[open] summary:after{{transform:translateY(-50%) rotate(45deg);background:var(--org)}}.faqx details p{{margin:0;padding:0 20px 18px;color:var(--mut)}}\n</style><style>\n.ar-hero{background:#fff;padding:50px 0 30px}.ar-hero h1{font-size:clamp(30px,5vw,68px);overflow-wrap:anywhere;text-transform:uppercase;max-width:980px;margin:8px 0 18px}\n.meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;color:var(--mut);font-size:14.5px}.av{width:44px;height:44px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:\"Barlow Condensed\",Impact,sans-serif;font-size:20px}.meta b{color:var(--ink)}\n.cover{margin:30px 0 0;border-radius:30px;overflow:hidden;aspect-ratio:21/9;position:relative}.cover img{width:100%;height:100%;object-fit:cover;object-position:50% 60%;animation:kb2 24s ease-in-out infinite alternate}@keyframes kb2{to{transform:scale(1.08)}}\n.cover figcaption{position:absolute;right:16px;bottom:16px;background:rgba(8,26,53,.8);color:#fff;font-size:13px;padding:7px 12px;border-radius:999px}\n.prog{position:fixed;left:0;top:0;height:4px;width:100%;background:var(--org);transform-origin:0 50%;transform:scaleX(0);z-index:75}\n@supports (animation-timeline:scroll()){.prog{animation:prog linear both;animation-timeline:scroll(root)}@keyframes prog{to{transform:scaleX(1)}}}\n@supports not (animation-timeline:scroll()){.prog{display:none}}\n</style><style>\n.ar-body{padding:30px 0 90px}.arg{display:grid;grid-template-columns:240px minmax(0,1fr);gap:56px;align-items:start}\n.toc{position:sticky;top:120px;border-left:2px solid var(--line);padding-left:18px}.toc b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:1px;color:var(--mut);margin-bottom:10px}.toc a{display:block;padding:6px 0;text-decoration:none;color:var(--mut);font-weight:600;font-size:15px}.toc a:hover{color:var(--navy)}\n.art{max-width:720px;font-size:17.5px;line-height:1.75}.art h2{font-size:clamp(30px,3.4vw,42px);margin:48px 0 12px}.art h3{font-size:24px;margin:26px 0 8px}.art p{margin:0 0 16px}\n.short{background:var(--navy);color:#dce8f5;border-radius:22px;padding:24px 26px;position:relative;overflow:hidden}.short b{color:#fff}.short h2{color:#fff;font-size:26px;margin:0 0 8px}\n.short:after{content:\"\";position:absolute;right:-50px;top:-50px;width:160px;height:160px;border-radius:50%;border:2px solid rgba(95,179,224,.35);animation:ripple 5s ease-out infinite}\n.mth{display:grid;gap:14px;margin:20px 0}.mc{border:1.5px solid var(--line);border-radius:18px;padding:18px 20px;display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px}.mc i{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-style:normal;font-family:\"Barlow Condensed\",Impact,sans-serif;font-size:24px;color:#fff;background:var(--navy)}\n.mc h3{margin:0 0 4px}.mc p{margin:0;font-size:16px;color:var(--mut)}\n.ctbl{overflow-x:auto;border:1px solid var(--line);border-radius:18px;margin:16px 0}.ctbl table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.ctbl th{background:var(--foam);text-align:left;padding:12px 14px}.ctbl td{padding:12px 14px;border-top:1px solid var(--line)}\n.note{background:var(--cream);border-radius:16px;padding:16px 18px;font-size:16px}\n.auth{display:grid;grid-template-columns:70px minmax(0,1fr);gap:16px;align-items:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0;margin:40px 0}.auth .av{width:70px;height:70px;font-size:28px}\n.rel{background:var(--foam);border-radius:22px;padding:24px;display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap}\n@media(max-width:960px){.arg{grid-template-columns:1fr}.toc{position:static;border-left:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 16px}.toc b{width:100%}}\n</style>\n<section class=\"ar-hero\"><span class=\"prog\" aria-hidden=\"true\"></span>\n<div class=\"wrap rv\"><nav class=\"crumb\" aria-label=\"Breadcrumb\"><a href=\"/\">Home</a><span>/</span><a href=\"/blogs/\">Guides</a><span>/</span><b>Can water damage ruin your kitchen floor permanently</b></nav><span class=\"eyebrow\">Article</span><h1>Can water damage ruin your kitchen floor permanently?</h1>\n<div class=\"meta\"><span class=\"av\">TD</span><span>By <b>Tom (Tamer) Duzgun</b>, NSW Contractor Licence 272496C, 20 years' experience</span><span>· Updated December 2026</span><span>· 4 min read</span></div></div></section>\n<section class=\"ar-body\"><div class=\"wrap arg\"><nav class=\"toc\" aria-label=\"On this page\"><b>On this page</b><a href=\"#short\">Short answer</a><a href=\"#sources\">Where the water comes from</a><a href=\"#signs\">Early signs</a><a href=\"#prevent\">Protecting the floor in a renovation</a><a href=\"#faq\">Questions</a></nav>\n<article class=\"art\"><div class=\"short sv\" id=\"short\"><h2>Short answer</h2><p style=\"margin:0\"><b>Yes, if it is left.</b> Water from a sink, dishwasher or nearby laundry can swell timber floors, loosen tiles and damage the substrate. Caught early, the damage is usually limited.</p></div><h2 id=\"sources\">Where the water comes from</h2><ul><li>Dishwasher and sink connections</li><li>Failed sealant along benches and splashbacks</li><li>A laundry next to the kitchen</li><li>Mopping water getting into joints</li></ul><h2 id=\"signs\">Early signs</h2><ul><li>Swelling cabinet bases or kickboards</li><li>Lifting or loose tiles</li><li>Cupping in timber floors</li><li>A musty smell under the sink</li></ul><h2 id=\"prevent\">Protecting the floor in a renovation</h2><p>Kitchens are not classed as wet areas, but a membrane around the sink and dishwasher zone in a renovation is cheap protection compared with replacing a floor.</p>\n<div class=\"auth\"><span class=\"av\">TD</span><div><b>Tom (Tamer) Duzgun</b><br><span style=\"color:var(--mut);font-size:15.5px\">Waterproofing Technician, NSW Contractor Licence 272496C, 20 years' experience. Ultimate Waterproofing Solutions, Auburn.</span></div></div>\n<h2 id=\"faq\">Questions</h2><div class=\"faqx\"><details open=\"\"><summary>Is it a plumbing problem?</summary><p>If water is under pressure from a pipe, call a plumber. See our <a href=\"/kitchen-leaks-under-the-sink-how-to-tell-if-its-a-plumbing-issue-or-water-damage/\">under-sink guide</a>.</p></details><details><summary>Does a kitchen need waterproofing?</summary><p>It is not required like a bathroom, but many owners choose it in a renovation.</p></details></div>\n<div class=\"rel sv\" style=\"margin-top:30px\"><div><b style=\"font-family:'Barlow Condensed',Impact,sans-serif;font-size:24px;text-transform:uppercase\">Need a hand?</b><p style=\"margin:4px 0 0;color:var(--mut);font-size:16px\">See <a href=\"/kitchen-laundry-waterproofing/\" style=\"font-weight:700;color:var(--navy)\">kitchen and laundry waterproofing</a>, or ask for a free quote.</p></div><label for=\"gq\" class=\"btn btn-o\">Get a Free Quote →</label></div>\n</article></div></section>\n</main>"
+      }
+    }
+  ],
+  "css": "\n:root{--navy:#0d2a52;--deep:#081a35;--ink:#0b1730;--org:#e8761c;--org2:#cc6000;--sea:#5fb3e0;--foam:#e8f3fa;--cream:#f4f1ea;--line:#dde2ea;--mut:#55627a;--gut:40px;--r:22px}\n*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:90px}\nbody{margin:0;font:16.5px/1.6 Inter,system-ui,sans-serif;color:var(--ink);background:#fff;overflow-x:clip}\nimg{max-width:100%;height:auto;display:block}a{color:inherit}\nh1,h2,h3{font-family:\"Barlow Condensed\",Impact,sans-serif;font-weight:800;line-height:1.02;margin:0;letter-spacing:.2px}\nh2{font-size:clamp(34px,4.6vw,56px);text-transform:uppercase}h3{font-size:24px;text-transform:uppercase}\n.wrap{max-width:1240px;margin:0 auto;padding:0 var(--gut)}\n.eyebrow{display:inline-flex;gap:8px;align-items:center;font-weight:600;font-size:14px;color:var(--org2)}\n.eyebrow:before{content:\"\";width:22px;height:8px;border-radius:8px;background:repeating-linear-gradient(90deg,var(--org) 0 5px,transparent 5px 8px)}\n.lead{font-size:18px;color:var(--mut);max-width:680px}\n.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:700;text-decoration:none;cursor:pointer;border:0;font-size:16px;position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s}\n.btn-o{background:var(--org);color:#fff;box-shadow:0 10px 26px -8px rgba(232,118,28,.7)}\n.btn-o:hover{background:var(--org2);transform:translateY(-2px)}\n.btn-g{background:rgba(255,255,255,.08);color:#fff;border:1.5px solid rgba(255,255,255,.45)}.btn-g:hover{background:rgba(255,255,255,.16)}\n.btn:after{content:\"\";position:absolute;left:-40%;top:0;width:30%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);animation:shine 4.5s infinite}\n@keyframes shine{0%,70%{left:-40%}100%{left:130%}}\n.rv{animation:rvIn .9s both}@keyframes rvIn{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}\n@supports (animation-timeline:view()){.sv{animation:rvIn linear both;animation-timeline:view();animation-range:entry 0% entry 70%}}\n@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n@media(max-width:768px){:root{--gut:24px}}@media(max-width:430px){:root{--gut:18px}}\n\n\n\n.hdr{position:sticky;top:0;z-index:60;background:rgba(8,26,53,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08)}\n.util{background:#06142b;color:#c9d5e6;font-size:13px}.util .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:7px;padding-bottom:7px;flex-wrap:wrap}\n.util b{color:#fff;font-weight:600}.util a{text-decoration:none}\n.hbar{display:flex;align-items:center;gap:22px;padding-top:12px;padding-bottom:12px}\n.logo{background:#fff;border-radius:14px;padding:4px 8px;display:flex;flex:none;box-shadow:0 6px 18px -8px rgba(0,0,0,.5)}.logo img{height:58px;width:auto}\n.nav{display:flex;gap:4px;margin-left:auto}.nav>a,.nav .dd>span{color:#e6eef8;text-decoration:none;font-weight:600;font-size:15px;padding:10px 13px;border-radius:10px;display:block;cursor:default}\n.nav>a:hover,.nav .dd:hover>span{background:rgba(255,255,255,.08);color:#fff}\n.dd{position:relative}.ddm{position:absolute;top:100%;left:0;min-width:300px;background:#fff;border-radius:16px;padding:10px;box-shadow:0 24px 50px -16px rgba(8,26,53,.45);opacity:0;visibility:hidden;transform:translateY(8px);transition:.2s}\n.dd:hover .ddm,.dd:focus-within .ddm{opacity:1;visibility:visible;transform:none}.ddm a{display:block;padding:9px 12px;border-radius:10px;text-decoration:none;color:var(--ink);font-weight:600;font-size:14.5px}.ddm a:hover{background:var(--foam);color:var(--navy)}\n.hph{display:flex;flex-direction:column;line-height:1.15;text-decoration:none;color:#fff;font-weight:700}.hph small{color:#9fb3cc;font-weight:500;font-size:12px}\n.hcta{flex:none}.burg{display:none}\n.mtog{position:absolute;opacity:0;pointer-events:none}\n.burg{width:46px;height:46px;border-radius:50%;border:1.5px solid rgba(255,255,255,.35);align-items:center;justify-content:center;cursor:pointer;flex:none;margin-left:auto}\n.burg i,.burg i:before,.burg i:after{display:block;width:18px;height:2px;background:#fff;border-radius:2px;position:relative;transition:.25s}.burg i:before,.burg i:after{content:\"\";position:absolute}.burg i:before{top:-6px}.burg i:after{top:6px}\n.mmenu{position:fixed;left:0;right:0;top:0;bottom:0;background:#fff;z-index:70;overflow:auto;padding:0 0 30px;clip-path:inset(0 0 100% 0);transition:clip-path .45s cubic-bezier(.7,0,.2,1);pointer-events:none}\n.mtog:checked~.mmenu{clip-path:inset(0 0 0 0);pointer-events:auto}\n.mm-top{display:flex;align-items:center;justify-content:space-between;padding:14px var(--gut);border-bottom:1px solid var(--line)}\n.mm-x{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--ink);display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:22px}\n.mm-list{padding:0 var(--gut)}.mm-list>a,.mm-list summary{display:flex;justify-content:space-between;padding:16px 0;border-bottom:1px solid var(--line);font-weight:700;text-transform:uppercase;letter-spacing:.5px;font-size:15px;text-decoration:none;cursor:pointer;list-style:none}\n.mm-list summary::-webkit-details-marker{display:none}.mm-list summary:after{content:\"\\203A\";transform:rotate(90deg);font-size:20px;line-height:1}\n.mm-list details[open] summary:after{transform:rotate(-90deg)}.mm-list details a{display:block;padding:10px 0 10px 14px;text-decoration:none;color:var(--mut);font-weight:600}\n.mm-cta{display:grid;gap:12px;padding:22px var(--gut) 0}.mm-cta a,.mm-cta label{justify-content:center}.btn-dk{background:var(--ink);color:#fff}\n@media(max-width:1180px){.nav,.hph{display:none}.burg{display:flex}.hcta{margin-left:0}}\n@media(max-width:560px){.hcta{display:none}.util .u2{display:none}.logo img{height:40px}}\n\n\n\n.crumb{{display:flex;flex-wrap:wrap;gap:8px;font-size:13.5px;margin-bottom:18px}}.crumb a{{text-decoration:none;opacity:.8}}.crumb a:hover{{opacity:1;text-decoration:underline}}.crumb span{{opacity:.45}}.crumb b{{font-weight:600}}\n.sec{{padding:90px 0}}.sec h2{{margin:10px 0 14px}}.cream{{background:var(--cream)}}.foamb{{background:var(--foam)}}\n.cta-band{{background:linear-gradient(135deg,var(--navy),var(--deep));color:#fff;border-radius:28px;padding:44px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;position:relative;overflow:hidden}}\n.cta-band h2{{color:#fff;font-size:clamp(28px,3.6vw,44px);margin:0;overflow-wrap:anywhere}}.cta-band>div{{min-width:0}}.cta-band p{{color:#c9d5e6;margin:8px 0 0}}.cta-band .acts{{display:flex;gap:12px;flex-wrap:wrap}}\n.cta-band:after{{content:\"\";position:absolute;right:-60px;bottom:-90px;width:260px;height:260px;border-radius:50%;border:2px solid rgba(95,179,224,.35);box-shadow:0 0 0 30px rgba(95,179,224,.08)}}\n.faqx details{{background:#fff;border-radius:16px;margin-bottom:12px;box-shadow:0 10px 24px -22px rgba(13,42,82,.6);border:1px solid var(--line)}}\n.faqx summary{{padding:18px 54px 18px 20px;font-weight:700;cursor:pointer;list-style:none;position:relative}}.faqx summary::-webkit-details-marker{{display:none}}\n.faqx summary:after{{content:\"+\";position:absolute;right:18px;top:50%;transform:translateY(-50%);width:26px;height:26px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;transition:.3s}}\n.faqx details[open] summary:after{{transform:translateY(-50%) rotate(45deg);background:var(--org)}}.faqx details p{{margin:0;padding:0 20px 18px;color:var(--mut)}}\n\n\n\n.ar-hero{background:#fff;padding:50px 0 30px}.ar-hero h1{font-size:clamp(30px,5vw,68px);overflow-wrap:anywhere;text-transform:uppercase;max-width:980px;margin:8px 0 18px}\n.meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;color:var(--mut);font-size:14.5px}.av{width:44px;height:44px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:\"Barlow Condensed\",Impact,sans-serif;font-size:20px}.meta b{color:var(--ink)}\n.cover{margin:30px 0 0;border-radius:30px;overflow:hidden;aspect-ratio:21/9;position:relative}.cover img{width:100%;height:100%;object-fit:cover;object-position:50% 60%;animation:kb2 24s ease-in-out infinite alternate}@keyframes kb2{to{transform:scale(1.08)}}\n.cover figcaption{position:absolute;right:16px;bottom:16px;background:rgba(8,26,53,.8);color:#fff;font-size:13px;padding:7px 12px;border-radius:999px}\n.prog{position:fixed;left:0;top:0;height:4px;width:100%;background:var(--org);transform-origin:0 50%;transform:scaleX(0);z-index:75}\n@supports (animation-timeline:scroll()){.prog{animation:prog linear both;animation-timeline:scroll(root)}@keyframes prog{to{transform:scaleX(1)}}}\n@supports not (animation-timeline:scroll()){.prog{display:none}}\n\n\n\n.ar-body{padding:30px 0 90px}.arg{display:grid;grid-template-columns:240px minmax(0,1fr);gap:56px;align-items:start}\n.toc{position:sticky;top:120px;border-left:2px solid var(--line);padding-left:18px}.toc b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:1px;color:var(--mut);margin-bottom:10px}.toc a{display:block;padding:6px 0;text-decoration:none;color:var(--mut);font-weight:600;font-size:15px}.toc a:hover{color:var(--navy)}\n.art{max-width:720px;font-size:17.5px;line-height:1.75}.art h2{font-size:clamp(30px,3.4vw,42px);margin:48px 0 12px}.art h3{font-size:24px;margin:26px 0 8px}.art p{margin:0 0 16px}\n.short{background:var(--navy);color:#dce8f5;border-radius:22px;padding:24px 26px;position:relative;overflow:hidden}.short b{color:#fff}.short h2{color:#fff;font-size:26px;margin:0 0 8px}\n.short:after{content:\"\";position:absolute;right:-50px;top:-50px;width:160px;height:160px;border-radius:50%;border:2px solid rgba(95,179,224,.35);animation:ripple 5s ease-out infinite}\n.mth{display:grid;gap:14px;margin:20px 0}.mc{border:1.5px solid var(--line);border-radius:18px;padding:18px 20px;display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px}.mc i{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-style:normal;font-family:\"Barlow Condensed\",Impact,sans-serif;font-size:24px;color:#fff;background:var(--navy)}\n.mc h3{margin:0 0 4px}.mc p{margin:0;font-size:16px;color:var(--mut)}\n.ctbl{overflow-x:auto;border:1px solid var(--line);border-radius:18px;margin:16px 0}.ctbl table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.ctbl th{background:var(--foam);text-align:left;padding:12px 14px}.ctbl td{padding:12px 14px;border-top:1px solid var(--line)}\n.note{background:var(--cream);border-radius:16px;padding:16px 18px;font-size:16px}\n.auth{display:grid;grid-template-columns:70px minmax(0,1fr);gap:16px;align-items:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0;margin:40px 0}.auth .av{width:70px;height:70px;font-size:28px}\n.rel{background:var(--foam);border-radius:22px;padding:24px;display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap}\n@media(max-width:960px){.arg{grid-template-columns:1fr}.toc{position:static;border-left:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 16px}.toc b{width:100%}}\n\n\n\n.gqt{position:fixed;opacity:0;pointer-events:none;top:0;left:0}\n.qtab{position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:80;background:var(--org);color:#fff;writing-mode:vertical-rl;padding:18px 12px;border-radius:14px 0 0 14px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;font-size:13px;cursor:pointer;box-shadow:-8px 10px 26px -10px rgba(204,96,0,.7);display:flex;align-items:center;gap:8px}\n.qtab:before{content:\"\";width:10px;height:13px;background:#fff;-webkit-mask:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 13'%3E%3Cpath d='M5 0C5 0 0 6 0 8.5a5 5 0 0 0 10 0C10 6 5 0 5 0z'/%3E%3C/svg%3E\") center/contain no-repeat;mask:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 13'%3E%3Cpath d='M5 0C5 0 0 6 0 8.5a5 5 0 0 0 10 0C10 6 5 0 5 0z'/%3E%3C/svg%3E\") center/contain no-repeat}\n.qov{position:fixed;inset:0;background:rgba(8,26,53,.55);backdrop-filter:blur(3px);z-index:90;opacity:0;visibility:hidden;transition:.3s}\n.qp{position:fixed;top:0;right:0;bottom:0;width:min(460px,100%);background:#fff;z-index:95;transform:translateX(105%);transition:transform .45s cubic-bezier(.2,.8,.2,1);overflow:auto;color:var(--ink)}\n.gqt:checked~.qov{opacity:1;visibility:visible}.gqt:checked~.qp{transform:none}\n.qhd{background:linear-gradient(150deg,var(--navy),var(--deep));color:#fff;padding:26px 26px 52px;position:relative;overflow:hidden}.qhd h2{font-size:34px;color:#fff}.qhd small{color:var(--org);font-weight:700;text-transform:uppercase;letter-spacing:1px;font-size:12px}\n.qhd .waves{height:40px}.qx{position:absolute;right:18px;top:18px;width:40px;height:40px;border-radius:50%;border:1.5px solid rgba(255,255,255,.5);display:grid;place-items:center;cursor:pointer;font-size:20px;z-index:2}\n.qf{padding:22px 26px 30px;display:grid;gap:14px}.qf .r2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}\n.qf label{font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;display:grid;gap:6px}\n.qf input,.qf select,.qf textarea{font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;width:100%;min-width:0;background:#fff;color:var(--ink);text-transform:none;letter-spacing:0;font-weight:400}\n.qf input:focus,.qf select:focus,.qf textarea:focus{outline:3px solid rgba(95,179,224,.45);border-color:var(--sea)}\n.qf .btn{justify-content:center;width:100%}.qnote{font-size:13px;color:var(--mut);text-align:center;margin:0}.capt{border:1.5px dashed var(--line);border-radius:12px;padding:12px;font-size:13px;color:var(--mut);text-align:center}\n.ft{background:#06142b;color:#9fb3cc;padding:80px 0 110px;font-size:15px;position:relative;isolation:isolate}\n.fgrid2{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:40px}\n.ft h4{color:#fff;font-family:\"Barlow Condensed\",Impact,sans-serif;font-size:20px;text-transform:uppercase;letter-spacing:.5px;margin:0 0 14px}\n.ft a{color:#c9d5e6;text-decoration:none}.ft a:hover{color:#fff}.ft ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}\n.ft .logo{display:inline-flex;margin-bottom:16px}.contact li{overflow-wrap:anywhere}\n.core{display:flex;flex-wrap:wrap;gap:10px 22px;border-top:1px solid rgba(255,255,255,.1);border-bottom:1px solid rgba(255,255,255,.1);padding:18px 0;margin:46px 0 22px}\n.legal{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13.5px}\n.gbp{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.2)}\n.mbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:85;background:#fff;box-shadow:0 -10px 30px -10px rgba(8,26,53,.35);padding:10px;gap:10px;grid-template-columns:1fr 1fr}\n.mbar a,.mbar label{justify-content:center;padding:14px 10px}\n@media(max-width:960px){.fgrid2{grid-template-columns:repeat(2,minmax(0,1fr))}}\n@media(max-width:720px){.qtab{display:none}.mbar{display:grid}.fgrid2{grid-template-columns:1fr}.qf .r2{grid-template-columns:1fr}}\n",
+  "fonts": [
+    "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+  ],
+  "body": "",
+  "_schemas": [
+    {
+      "type": "Article",
+      "data": {
+        "@type": "Article",
+        "@id": "https://ultimatewaterproofingsolutions.com.au/can-water-damage-ruin-your-kitchen-floor-permanently/#article",
+        "headline": "Can water damage ruin your kitchen floor permanently?",
+        "author": {
+          "@id": "https://ultimatewaterproofingsolutions.com.au/#person-tamer-duzgun"
+        },
+        "publisher": {
+          "@id": "https://ultimatewaterproofingsolutions.com.au/#localbusiness"
+        },
+        "dateModified": "2026-12-21",
+        "mainEntityOfPage": "https://ultimatewaterproofingsolutions.com.au/can-water-damage-ruin-your-kitchen-floor-permanently/"
+      }
+    },
+    {
+      "type": "Person",
+      "data": {
+        "@type": "Person",
+        "@id": "https://ultimatewaterproofingsolutions.com.au/#person-tamer-duzgun",
+        "name": "Tamer (Tom) Duzgun",
+        "jobTitle": "Waterproofing Technician",
+        "hasCredential": {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "NSW Contractor Licence",
+          "identifier": "272496C"
+        }
+      }
+    },
+    {
+      "type": "HomeAndConstructionBusiness",
+      "data": {
+        "@type": "HomeAndConstructionBusiness",
+        "@id": "https://ultimatewaterproofingsolutions.com.au/#localbusiness",
+        "name": "Ultimate Waterproofing Solutions",
+        "url": "https://ultimatewaterproofingsolutions.com.au/",
+        "telephone": "+61430845142",
+        "email": "info@ultimatewaterproofingsolutions.com.au",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "6A Cover Street",
+          "addressLocality": "Auburn",
+          "addressRegion": "NSW",
+          "postalCode": "2144",
+          "addressCountry": "AU"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -33.850203,
+          "longitude": 151.0241719
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday"
+            ],
+            "opens": "07:00",
+            "closes": "22:00"
+          }
+        ],
+        "areaServed": {
+          "@type": "City",
+          "name": "Sydney"
+        },
+        "hasMap": "https://www.google.com/maps/place/Ultimate+Waterproofing+Solutions/@-33.850203,151.0241719,17z",
+        "parentOrganization": {
+          "@type": "Organization",
+          "@id": "https://ultimatewaterproofingsolutions.com.au/#organization",
+          "legalName": "Impress Tiling and Waterproofing Pty Ltd",
+          "taxID": "55 630 801 277"
+        },
+        "employee": {
+          "@type": "Person",
+          "@id": "https://ultimatewaterproofingsolutions.com.au/#person-tamer-duzgun",
+          "name": "Tamer (Tom) Duzgun",
+          "jobTitle": "Waterproofing Technician",
+          "hasCredential": {
+            "@type": "EducationalOccupationalCredential",
+            "credentialCategory": "NSW Contractor Licence",
+            "identifier": "272496C"
+          }
+        },
+        "logo": "https://ultimatewaterproofingsolutions.com.au/uploads/uws-logo.png",
+        "image": "https://ultimatewaterproofingsolutions.com.au/uploads/uws-logo.png",
+        "sameAs": [
+          "https://www.google.com/maps/place/Ultimate+Waterproofing+Solutions/@-33.850203,151.0241719,17z"
+        ]
+      }
+    },
+    {
+      "type": "BreadcrumbList",
+      "data": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://ultimatewaterproofingsolutions.com.au/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Guides",
+            "item": "https://ultimatewaterproofingsolutions.com.au/blogs/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Can water damage ruin your kitchen floor permanently",
+            "item": "https://ultimatewaterproofingsolutions.com.au/can-water-damage-ruin-your-kitchen-floor-permanently/"
+          }
+        ]
+      }
+    },
+    {
+      "type": "FAQPage",
+      "data": {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is it a plumbing problem?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "If water is under pressure from a pipe, call a plumber. See our under-sink guide."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does a kitchen need waterproofing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is not required like a bathroom, but many owners choose it in a renovation."
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
