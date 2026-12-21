@@ -154,11 +154,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-21T04:31:30.424Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-21T04:31:30.424Z",
-    "updatedBy": "alper"
+    "updatedAt": "2026-12-21T04:36:56.222Z",
+    "updatedBy": "alper",
+    "noindex": true
   },
   {
     "id": "pg-11",
