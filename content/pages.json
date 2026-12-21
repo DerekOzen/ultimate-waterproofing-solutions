@@ -175,9 +175,11 @@
     "status": "published",
     "createdAt": "2026-12-21T04:31:30.424Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-21T04:36:56.222Z",
+    "updatedAt": "2026-12-21T06:20:36.309Z",
     "updatedBy": "alper",
-    "noindex": true
+    "noindex": true,
+    "featuredImage": "/uploads/uws-home-shower.webp",
+    "featuredImageAlt": "Thanks, we've got it"
   },
   {
     "id": "pg-11",
