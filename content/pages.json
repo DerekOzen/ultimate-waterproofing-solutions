@@ -3107,11 +3107,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
-    "updatedAt": "2026-12-21T09:59:14.027Z",
+    "status": "published",
+    "updatedAt": "2026-12-21T10:01:25.898Z",
     "updatedBy": "alper",
     "createdAt": "2026-12-21T09:59:14.027Z",
-    "createdBy": "alper"
+    "createdBy": "alper",
+    "featuredImage": "/uploads/rooftop-waterproofing-membrane-applicati-db47fae4.webp",
+    "featuredImageAlt": "Waterproofer rolling a white membrane over a flat concrete roof"
   },
   {
     "id": "pg-174",
