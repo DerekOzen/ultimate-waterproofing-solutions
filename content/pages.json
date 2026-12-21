@@ -3096,5 +3096,21 @@
     "updatedBy": "alper",
     "featuredImage": "/uploads/uws-home-shower.webp",
     "featuredImageAlt": "Shower with a linear drain"
+  },
+  {
+    "id": "pg-173",
+    "path": "/rooftop-waterproofing",
+    "type": "service",
+    "title": "Rooftop Waterproofing",
+    "seoTitle": "Rooftop and Flat Roof Waterproofing | UWS Sydney",
+    "seoDescription": "Flat concrete roofs, roof decks and terraces waterproofed with a liquid membrane, fixings and penetrations sealed. Sydney wide. Free quote.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "updatedAt": "2026-12-21T09:59:14.027Z",
+    "updatedBy": "alper",
+    "createdAt": "2026-12-21T09:59:14.027Z",
+    "createdBy": "alper"
   }
 ]
