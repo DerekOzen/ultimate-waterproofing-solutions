@@ -103,8 +103,10 @@
     "status": "published",
     "createdAt": "2026-12-21T04:31:30.424Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-21T05:25:57.896Z",
-    "updatedBy": "alper"
+    "updatedAt": "2026-12-21T06:19:35.647Z",
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/uws-home-balcony.webp",
+    "featuredImageAlt": "Areas we service"
   },
   {
     "id": "pg-7",
