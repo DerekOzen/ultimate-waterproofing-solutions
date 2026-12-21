@@ -157,8 +157,10 @@
     "status": "published",
     "createdAt": "2026-12-21T04:31:30.424Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-21T05:25:57.896Z",
-    "updatedBy": "alper"
+    "updatedAt": "2026-12-21T06:20:17.033Z",
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/uws-logo.png",
+    "featuredImageAlt": "Terms and Conditions"
   },
   {
     "id": "pg-10",
