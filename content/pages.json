@@ -3123,10 +3123,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
-    "updatedAt": "2026-12-21T09:59:56.703Z",
+    "status": "published",
+    "updatedAt": "2026-12-21T10:00:47.228Z",
     "updatedBy": "alper",
     "createdAt": "2026-12-21T09:59:56.703Z",
-    "createdBy": "alper"
+    "createdBy": "alper",
+    "featuredImage": "/uploads/planter-box-after-waterproofing-sq-19a2a790.webp",
+    "featuredImageAlt": "Planter box after a new waterproofing membrane"
   }
 ]
