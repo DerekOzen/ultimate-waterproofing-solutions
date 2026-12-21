@@ -3112,5 +3112,21 @@
     "updatedBy": "alper",
     "createdAt": "2026-12-21T09:59:14.027Z",
     "createdBy": "alper"
+  },
+  {
+    "id": "pg-174",
+    "path": "/planter-box-waterproofing",
+    "type": "service",
+    "title": "Planter Box Waterproofing",
+    "seoTitle": "Planter Box Waterproofing and Re-lining | UWS Sydney",
+    "seoDescription": "Planter boxes stripped, repaired and re-lined with a waterproofing membrane so wet soil stops seeping into walls, slabs and paving. Sydney wide.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "updatedAt": "2026-12-21T09:59:56.703Z",
+    "updatedBy": "alper",
+    "createdAt": "2026-12-21T09:59:56.703Z",
+    "createdBy": "alper"
   }
 ]
